@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>摄影拍摄方案库</title>
+  <style>
+    :root {
+      --ink: #1c241f;
+      --muted: #65706a;
+      --paper: #fbfbf5;
+      --line: #d9ded3;
+      --leaf: #2f6a46;
+      --sun: #f2ca67;
+      --tomato: #d9553f;
+      --sky: #d9eef1;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+    }
+    header {
+      padding: 72px clamp(20px, 6vw, 86px) 42px;
+      background: linear-gradient(135deg, rgba(217,238,241,.9), rgba(242,202,103,.35) 54%, rgba(217,85,63,.14));
+      border-bottom: 1px solid var(--line);
+    }
+    main { padding: 36px clamp(18px, 5vw, 72px) 72px; }
+    h1 { margin: 0 0 12px; font-size: clamp(36px, 6vw, 68px); line-height: 1.08; letter-spacing: 0; }
+    h2 { margin: 0 0 18px; font-size: clamp(24px, 3vw, 34px); }
+    p { margin: 0 0 12px; }
+    .intro { max-width: 760px; color: var(--muted); font-size: clamp(16px, 2vw, 20px); }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .card {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      color: inherit;
+      text-decoration: none;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform .16s ease, box-shadow .16s ease;
+    }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(28,36,31,.12); }
+    .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+    .card-body { padding: 18px; }
+    .card h3 { margin: 0 0 8px; font-size: 20px; line-height: 1.3; }
+    .meta { color: var(--leaf); font-size: 13px; margin-bottom: 8px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .tag { background: rgba(47,106,70,.1); color: var(--leaf); border-radius: 999px; padding: 4px 9px; font-size: 12px; }
+    footer { color: var(--muted); border-top: 1px solid var(--line); padding: 22px clamp(18px, 5vw, 72px); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>摄影拍摄方案库</h1>
+      <p class="intro">用于沉淀人像、商业、视频静帧拆解等拍摄方案。每个方案包含参考图、器材设定、分镜、现场光线、参数速查和后期方向。</p>
+    </div>
+  </header>
+  <main>
+    <section class="wrap">
+      <h2>方案列表</h2>
+      <div class="grid">
+        <a class="card" href="plans/summer-vibes-pocket4-z8/">
+          <img src="plans/summer-vibes-pocket4-z8/frames/frame_04_07.60s.jpg" alt="夏日氛围感人像摄影拍摄方案封面">
+          <div class="card-body">
+            <div class="meta">人像摄影 / 夏日氛围 / Nikon Z8</div>
+            <h3>夏日氛围感人像摄影拍摄方案</h3>
+            <p>基于视频静帧拆解：树林草地、草帽、番茄、泡泡与浅色穿搭。器材为 Nikon Z8 + Tamron 35-150mm F/2-2.8 Di III VXD。</p>
+            <div class="tags"><span class="tag">Z8</span><span class="tag">35-150mm</span><span class="tag">草地</span><span class="tag">泡泡</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">© 摄影拍摄方案库</div>
+  </footer>
+</body>
+</html>
