@@ -75,9 +75,9 @@
     figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; }
     .moodboard { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .moodboard img { aspect-ratio: 16 / 9; object-fit: cover; }
-    .photo-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
-    .photo-gallery figure { background: rgba(255,255,255,.74); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
-    .photo-gallery img { aspect-ratio: 3 / 4; object-fit: cover; }
+    .photo-gallery, .action-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+    .photo-gallery figure, .action-gallery figure { background: rgba(255,255,255,.74); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+    .photo-gallery img, .action-gallery img { aspect-ratio: 3 / 4; object-fit: cover; }
     .feature-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
     .feature-pair figure { min-height: 100%; background: rgba(255,255,255,.74); border: 1px solid var(--line); border-radius: 8px; padding: 12px; }
     .feature-pair img { aspect-ratio: 4 / 5; object-fit: cover; }
@@ -114,20 +114,20 @@
       section { margin-bottom: 34px; }
       h2 { font-size: 25px; margin-bottom: 12px; }
       .grid { gap: 14px; }
-      .grid.two, .grid.three, .moodboard, .feature-pair, .photo-gallery { grid-template-columns: 1fr; }
+      .grid.two, .grid.three, .moodboard, .feature-pair, .photo-gallery, .action-gallery { grid-template-columns: 1fr; }
       .section-lead { font-size: 14px; line-height: 1.62; margin-bottom: 14px; }
-      .feature-pair figure, .photo-gallery figure {
+      .feature-pair figure, .photo-gallery figure, .action-gallery figure {
         padding: 0;
         overflow: hidden;
         background: var(--white);
       }
-      .feature-pair img, .photo-gallery img {
+      .feature-pair img, .photo-gallery img, .action-gallery img {
         border: 0;
         border-radius: 0;
         aspect-ratio: 2 / 3;
         object-fit: cover;
       }
-      .feature-pair figcaption, .photo-gallery figcaption {
+      .feature-pair figcaption, .photo-gallery figcaption, .action-gallery figcaption {
         margin: 0;
         padding: 10px 12px 12px;
         font-size: 12px;
@@ -211,6 +211,22 @@
         <figure><img src="assets/mint-forest/mint-forest-8.jpg" alt="薄荷少女写真 8"><figcaption>薄荷组 3：利用树荫里的斑驳亮部，强化森系夏日感。</figcaption></figure>
         <figure><img src="assets/mint-forest/mint-forest-10.jpg" alt="薄荷少女写真 10"><figcaption>薄荷组 4：长焦压缩背景，让绿色层次变得干净。</figcaption></figure>
         <figure><img src="assets/mint-forest/mint-forest-11.jpg" alt="薄荷少女写真 11"><figcaption>薄荷组 5：收尾特写，保留眼神光和皮肤通透感。</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>动作参考</h2>
+      <p class="section-lead">这组只作为动作参考使用，不单独区分风格。重点看身体方向、手部位置、草帽互动、坐卧姿态和眼神落点，拍摄时可直接套用到前面的夏日清透主题中。</p>
+      <div class="grid action-gallery">
+        <figure><img src="assets/action-reference/action-reference-1.jpg" alt="动作参考 1"><figcaption>扶帽站姿：一只手触碰帽檐，身体微侧，降低直站的僵硬感。</figcaption></figure>
+        <figure><img src="assets/action-reference/action-reference-2.jpg" alt="动作参考 2"><figcaption>侧身看镜头：肩线斜向镜头，脸转回来，适合半身肖像。</figcaption></figure>
+        <figure><img src="assets/action-reference/action-reference-3.jpg" alt="动作参考 3"><figcaption>手臂框架：抬手制造弧线，让画面上半部分更有呼吸。</figcaption></figure>
+        <figure><img src="assets/action-reference/action-reference-4.jpg" alt="动作参考 4"><figcaption>低头整理：用整理帽子或头发作为动作触发，表情更自然。</figcaption></figure>
+        <figure><img src="assets/action-reference/action-reference-5.jpg" alt="动作参考 5"><figcaption>横卧姿态：身体形成斜线，适合草地或野餐布上的安静画面。</figcaption></figure>
+        <figure><img src="assets/action-reference/action-reference-6.jpg" alt="动作参考 6"><figcaption>坐姿回望：身体朝一侧，眼神回到镜头，画面更有故事感。</figcaption></figure>
+        <figure><img src="assets/action-reference/action-reference-7.jpg" alt="动作参考 7"><figcaption>双手道具：双手参与画面，适合替换成番茄、葡萄或草帽。</figcaption></figure>
+        <figure><img src="assets/action-reference/action-reference-8.jpg" alt="动作参考 8"><figcaption>前景遮挡：让叶片或帽檐进入边缘，增加层次但不抢脸部。</figcaption></figure>
+        <figure><img src="assets/action-reference/action-reference-9.jpg" alt="动作参考 9"><figcaption>收尾静态：减少手部动作，保留眼神和姿态线条作为干净肖像。</figcaption></figure>
       </div>
     </section>
 
