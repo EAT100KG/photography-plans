@@ -5,6 +5,7 @@
 ## 当前方案
 
 - [夏日氛围感人像摄影拍摄方案](plans/summer-vibes-pocket4-z8/)
+- [美式复古风格写真拍摄方案](plans/american-retro-portrait/)
 
 ## 新增方案约定
 

@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>美式复古风格写真拍摄方案</title>
+  <style>
+    :root {
+      --ink: #1b1712;
+      --paper: #efe2c4;
+      --card: #fff7e8;
+      --red: #b7332c;
+      --navy: #18345a;
+      --denim: #315f86;
+      --mustard: #d6a23c;
+      --brown: #6c4029;
+      --muted: #695946;
+      --line: #3a2b20;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      color: var(--ink);
+      background:
+        linear-gradient(rgba(27,23,18,.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(27,23,18,.035) 1px, transparent 1px),
+        var(--paper);
+      background-size: 18px 18px;
+      font-family: Georgia, "Times New Roman", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", serif;
+      line-height: 1.66;
+    }
+    header {
+      min-height: 78vh;
+      display: grid;
+      align-items: end;
+      color: #fff7e8;
+      background:
+        linear-gradient(180deg, rgba(27,23,18,.08) 0%, rgba(27,23,18,.18) 44%, rgba(27,23,18,.86) 100%),
+        url("assets/retro-babe/retro-babe-1.jpg") center 30%/cover no-repeat;
+      border-bottom: 8px solid var(--red);
+      padding: 44px clamp(20px, 6vw, 86px);
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(255,247,232,.18) .7px, transparent .8px);
+      background-size: 4px 4px;
+      mix-blend-mode: soft-light;
+    }
+    .hero-inner { max-width: 980px; position: relative; z-index: 1; }
+    .label {
+      display: inline-block;
+      padding: 5px 10px;
+      background: var(--red);
+      color: #fff7e8;
+      font: 700 13px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      border: 2px solid #fff7e8;
+    }
+    h1 {
+      margin: 14px 0 14px;
+      max-width: 860px;
+      font: 900 clamp(42px, 7vw, 88px)/.92 Georgia, "Times New Roman", serif;
+      letter-spacing: 0;
+      text-transform: uppercase;
+      text-shadow: 0 4px 0 rgba(0,0,0,.28);
+    }
+    .subtitle { max-width: 760px; margin: 0; font-size: clamp(16px, 2vw, 21px); }
+    main { padding: 34px clamp(18px, 5vw, 64px) 72px; }
+    section { max-width: 1180px; margin: 0 auto 46px; }
+    h2 {
+      margin: 0 0 16px;
+      font: 900 clamp(26px, 4vw, 46px)/1 Georgia, "Times New Roman", serif;
+      color: var(--red);
+      text-transform: uppercase;
+      border-bottom: 4px solid var(--line);
+      padding-bottom: 8px;
+    }
+    h3 { margin: 0 0 8px; font: 800 19px/1.22 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--navy); }
+    p { margin: 0 0 12px; }
+    .lead { max-width: 780px; color: var(--muted); font-size: 16px; }
+    .grid { display: grid; gap: 18px; }
+    .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .panel, .shot, .table-wrap, figure.card {
+      background: var(--card);
+      border: 3px solid var(--line);
+      box-shadow: 7px 7px 0 rgba(27,23,18,.22);
+      padding: 16px;
+    }
+    .panel.red { background: #f4d4c8; }
+    .panel.blue { background: #d8e2e7; }
+    .panel.gold { background: #f5e2aa; }
+    figure { margin: 0; }
+    img { display: block; width: 100%; border: 3px solid var(--line); background: #111; }
+    figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.45; }
+    .feature img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; }
+    .gallery img { aspect-ratio: 4 / 5; object-fit: cover; }
+    .pose img { aspect-ratio: 3 / 4; object-fit: cover; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .badge {
+      font: 800 12px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #fff7e8;
+      background: var(--navy);
+      border: 2px solid var(--line);
+      padding: 7px 9px;
+      text-transform: uppercase;
+    }
+    .badge:nth-child(2n) { background: var(--red); }
+    .badge:nth-child(3n) { background: var(--brown); }
+    table { width: 100%; border-collapse: collapse; font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    th, td { text-align: left; vertical-align: top; border-bottom: 2px solid rgba(58,43,32,.22); padding: 11px 10px; }
+    th { color: #fff7e8; background: var(--line); }
+    .shot { display: grid; grid-template-columns: 42% 1fr; gap: 16px; align-items: start; }
+    .shot img { aspect-ratio: 4 / 5; object-fit: cover; }
+    .shot ul, .panel ul { margin: 8px 0 0; padding-left: 20px; }
+    .shot li, .panel li { margin: 5px 0; }
+    .callout {
+      background: var(--line);
+      color: #fff7e8;
+      border: 4px solid var(--red);
+      box-shadow: 8px 8px 0 rgba(183,51,44,.28);
+      padding: 18px;
+    }
+    .callout strong { color: var(--mustard); }
+    @media (max-width: 860px) {
+      html, body { overflow-x: hidden; }
+      header {
+        min-height: min(76svh, 660px);
+        padding: 30px 16px;
+        background:
+          linear-gradient(180deg, rgba(27,23,18,.02) 0%, rgba(27,23,18,.16) 42%, rgba(27,23,18,.88) 100%),
+          url("assets/retro-babe/retro-babe-1.jpg") center 24%/cover no-repeat;
+      }
+      h1 { font-size: clamp(38px, 14vw, 56px); max-width: 100%; }
+      .subtitle { font-size: 14px; line-height: 1.55; }
+      main { padding: 20px 12px 54px; }
+      section { max-width: 100%; margin-bottom: 34px; }
+      h2 { font-size: 28px; }
+      .grid { gap: 14px; }
+      .grid > * { min-width: 0; }
+      .two, .three, .four { grid-template-columns: 1fr; }
+      .panel, .shot, .table-wrap, figure.card { box-shadow: 5px 5px 0 rgba(27,23,18,.2); padding: 12px; }
+      .feature img, .gallery img, .pose img, .shot img { aspect-ratio: 4 / 5; object-fit: cover; }
+      .shot { grid-template-columns: 1fr; gap: 12px; }
+      .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      table { min-width: 640px; width: max-content; }
+      p, li, td, th, figcaption { overflow-wrap: anywhere; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero-inner">
+      <span class="label">American Retro Portrait</span>
+      <h1>美式复古风格写真拍摄方案</h1>
+      <p class="subtitle">基于三组写真拆解：海报墙、直闪、耳机、运动号码 T、牛仔短裤、西部帽与低机位。目标是做出 90s 美式杂志、汽车旅馆海报和西部公路感混合的复古人像。</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Visual Code</h2>
+      <div class="grid three">
+        <div class="panel red">
+          <h3>核心风格</h3>
+          <p>高反差、暖棕红、牛仔蓝、白色高光、轻微胶片颗粒。画面可以保留一点硬闪痕迹，别修得过于干净。</p>
+          <div class="badge-row"><span class="badge">Direct Flash</span><span class="badge">Denim</span><span class="badge">Poster Wall</span><span class="badge">Western Hat</span></div>
+        </div>
+        <div class="panel blue">
+          <h3>场景关键词</h3>
+          <p>室内海报墙、旧沙发、电话/耳机、街边墙面、停车场、旷野草地或木栅栏。背景越有年代痕迹，人物越容易成立。</p>
+        </div>
+        <div class="panel gold">
+          <h3>拍摄气质</h3>
+          <p>姿态更外放，肩线和腿部线条更明确。眼神可以直接、挑衅、放空或侧看，少做甜美微笑，多做有态度的停顿。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured Looks</h2>
+      <p class="lead">三组素材分别承担主视觉、动作库和西部支线，但网页统一为美式复古方案，不单独拆成多个风格。</p>
+      <div class="grid three feature">
+        <figure class="card"><img src="assets/retro-babe/retro-babe-1.jpg" alt="美式复古辣妹主视觉"><figcaption>海报墙 + 耳机 + 牛仔短裤：适合做封面，直闪和高反差是关键。</figcaption></figure>
+        <figure class="card"><img src="assets/pose-guide/pose-guide-1.jpg" alt="美式辣妹动作参考"><figcaption>动作库：腿部线条、手臂角度和肩线需要更明确，避免松散站姿。</figcaption></figure>
+        <figure class="card"><img src="assets/western/western-1.jpg" alt="西部复古写真参考"><figcaption>西部支线：草地低机位和帽檐阴影，适合补充户外复古感。</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Reference Gallery</h2>
+      <div class="grid three gallery">
+        <figure class="card"><img src="assets/retro-babe/retro-babe-1.jpg" alt="复古辣妹 1"><figcaption>室内海报墙主图，适合直闪半身。</figcaption></figure>
+        <figure class="card"><img src="assets/retro-babe/retro-babe-2.jpg" alt="复古辣妹 2"><figcaption>耳机和墙面元素建立 90s 生活感。</figcaption></figure>
+        <figure class="card"><img src="assets/retro-babe/retro-babe-3.jpg" alt="复古辣妹 3"><figcaption>运动上衣和牛仔短裤形成美式配色。</figcaption></figure>
+        <figure class="card"><img src="assets/retro-babe/retro-babe-4.jpg" alt="复古辣妹 4"><figcaption>侧身姿态适合拉长腰线和腿线。</figcaption></figure>
+        <figure class="card"><img src="assets/retro-babe/retro-babe-5.jpg" alt="复古辣妹 5"><figcaption>低饱和墙面和硬光阴影保留复古粗粝感。</figcaption></figure>
+        <figure class="card"><img src="assets/retro-babe/retro-babe-6.jpg" alt="复古辣妹 6"><figcaption>收尾近景，重点保留眼神和唇色。</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Pose Library</h2>
+      <p class="lead">姿势库用于现场快速调度动作：靠墙、叉腰、抬手、坐姿、低机位腿线、侧肩回头。拍摄时每个动作连续拍 8-12 张，保留最自然的过渡瞬间。</p>
+      <div class="grid four pose">
+        <figure class="card"><img src="assets/pose-guide/pose-guide-1.jpg" alt="动作 1"><figcaption>靠墙站姿：肩膀一高一低，重心放到一条腿。</figcaption></figure>
+        <figure class="card"><img src="assets/pose-guide/pose-guide-2.jpg" alt="动作 2"><figcaption>手放腰侧：强调腰线，适合 50-85mm 半身。</figcaption></figure>
+        <figure class="card"><img src="assets/pose-guide/pose-guide-3.jpg" alt="动作 3"><figcaption>抬手整理头发：制造上半身三角形结构。</figcaption></figure>
+        <figure class="card"><img src="assets/pose-guide/pose-guide-4.jpg" alt="动作 4"><figcaption>侧肩看镜头：眼神直接，态度更强。</figcaption></figure>
+        <figure class="card"><img src="assets/pose-guide/pose-guide-5.jpg" alt="动作 5"><figcaption>坐姿伸腿：低机位拍腿部线条。</figcaption></figure>
+        <figure class="card"><img src="assets/pose-guide/pose-guide-6.jpg" alt="动作 6"><figcaption>交叉腿站姿：稳定画面重心。</figcaption></figure>
+        <figure class="card"><img src="assets/pose-guide/pose-guide-7.jpg" alt="动作 7"><figcaption>手部靠近脸：适合中近景和直闪。</figcaption></figure>
+        <figure class="card"><img src="assets/pose-guide/pose-guide-8.jpg" alt="动作 8"><figcaption>坐姿后仰：增加松弛和电影感。</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Western Notes</h2>
+      <div class="grid three gallery">
+        <figure class="card"><img src="assets/western/western-1.jpg" alt="西部参考 1"><figcaption>帽檐阴影压住额头，脸部用反光板轻补。</figcaption></figure>
+        <figure class="card"><img src="assets/western/western-3.jpg" alt="西部参考 3"><figcaption>低机位保留草地前景，背景虚化成暖色块。</figcaption></figure>
+        <figure class="card"><img src="assets/western/western-5.jpg" alt="西部参考 5"><figcaption>户外支线适合日落前 1 小时，保留金色边缘光。</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Shooting Plan</h2>
+      <div class="grid">
+        <article class="shot">
+          <figure><img src="assets/retro-babe/retro-babe-1.jpg" alt="海报墙直闪"><figcaption>镜头一：海报墙直闪主图。</figcaption></figure>
+          <div>
+            <h3>1. 海报墙直闪半身</h3>
+            <p>人物离墙 30-80cm，允许闪光在墙面留下影子。正面或微侧站姿，眼神直接看镜头。</p>
+            <ul>
+              <li>焦段：35-50mm</li>
+              <li>参数：f/4-f/5.6，1/160s，ISO 400-800</li>
+              <li>光线：机顶闪或离机闪直打，闪光补偿 -0.3EV，保留硬边阴影。</li>
+            </ul>
+          </div>
+        </article>
+        <article class="shot">
+          <figure><img src="assets/pose-guide/pose-guide-5.jpg" alt="坐姿腿线"><figcaption>镜头二：坐姿与腿部线条。</figcaption></figure>
+          <div>
+            <h3>2. 低机位坐姿腿线</h3>
+            <p>相机略低于腰线，人物坐在台阶、沙发或椅子边缘，一条腿向镜头方向延伸，鞋尖不要正对镜头。</p>
+            <ul>
+              <li>焦段：35-70mm</li>
+              <li>参数：f/2.8-f/4，1/250s，ISO 400-1000</li>
+              <li>要点：用肩膀和膝盖形成斜线，避免四肢平行。</li>
+            </ul>
+          </div>
+        </article>
+        <article class="shot">
+          <figure><img src="assets/western/western-1.jpg" alt="西部帽户外"><figcaption>镜头三：西部帽户外支线。</figcaption></figure>
+          <div>
+            <h3>3. 西部帽户外低机位</h3>
+            <p>选择草地、木栅栏或旧墙。人物戴帽，身体微侧，眼神从帽檐下看向镜头或看远处。</p>
+            <ul>
+              <li>焦段：70-135mm</li>
+              <li>参数：f/2.8-f/4，1/800s，ISO 100-400</li>
+              <li>光线：侧逆光优先，帽檐压暗额头时用白反光板轻补。</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Gear & Settings</h2>
+      <div class="table-wrap">
+        <table>
+          <tr><th>场景</th><th>焦段</th><th>光圈</th><th>快门</th><th>ISO</th><th>要点</th></tr>
+          <tr><td>室内直闪</td><td>35-50mm</td><td>f/4-f/5.6</td><td>1/125s-1/200s</td><td>400-1000</td><td>保留硬阴影和高光反差，白平衡 4300K-5000K。</td></tr>
+          <tr><td>姿势库半身</td><td>50-85mm</td><td>f/2.8-f/4</td><td>1/250s</td><td>400-800</td><td>动作连续拍，肩线、手臂和腿部线条优先。</td></tr>
+          <tr><td>户外西部</td><td>70-135mm</td><td>f/2.8-f/4</td><td>1/800s</td><td>100-400</td><td>侧逆光、帽檐阴影、暖色背景。</td></tr>
+          <tr><td>近景肖像</td><td>85-150mm</td><td>f/2.8</td><td>1/500s</td><td>100-800</td><td>唇色、眼神和皮肤质感优先，背景保持简洁。</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Color Grade</h2>
+      <div class="callout">
+        <p><strong>调色方向：</strong>红色和橙色保留厚度，蓝色往牛仔蓝收，绿色降低存在感。肤色略暖但不要橘，黑位可以轻微抬起，加入少量颗粒。</p>
+        <p><strong>Lightroom 建议：</strong>对比 +12 到 +25，高光 -10，阴影 +8，黑色色阶 +6；HSL 红色饱和 +8，橙色明亮 +6，蓝色色相向青偏一点，绿色饱和 -20。颗粒 15-25，大小 20-30。</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
