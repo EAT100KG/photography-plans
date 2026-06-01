@@ -55,6 +55,18 @@
     .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
     .tag { background: rgba(47,106,70,.1); color: var(--leaf); border-radius: 999px; padding: 4px 9px; font-size: 12px; }
     footer { color: var(--muted); border-top: 1px solid var(--line); padding: 22px clamp(18px, 5vw, 72px); font-size: 13px; }
+    @media (max-width: 640px) {
+      header { padding: 38px 18px 28px; }
+      main { padding: 22px 14px 52px; }
+      h1 { font-size: 40px; }
+      h2 { font-size: 24px; }
+      .intro { font-size: 15px; line-height: 1.62; }
+      .grid { grid-template-columns: 1fr; gap: 14px; }
+      .card { border-radius: 8px; }
+      .card img { aspect-ratio: 2 / 3; object-position: center 34%; }
+      .card-body { padding: 14px; }
+      .card h3 { font-size: 19px; }
+    }
   </style>
 </head>
 <body>
