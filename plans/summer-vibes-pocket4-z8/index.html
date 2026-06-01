@@ -30,8 +30,8 @@
       display: grid;
       align-items: end;
       background:
-        linear-gradient(180deg, rgba(23,33,27,.18) 0%, rgba(23,33,27,.12) 42%, rgba(23,33,27,.74) 100%),
-        url("frames/frame_04_07.60s.jpg") center/cover no-repeat;
+        linear-gradient(180deg, rgba(23,33,27,.10) 0%, rgba(23,33,27,.08) 42%, rgba(23,33,27,.72) 100%),
+        url("assets/summer-sweet/summer-sweet-5.jpg") center 38%/cover no-repeat;
       color: var(--white);
       padding: 48px clamp(20px, 5vw, 72px);
     }
@@ -75,6 +75,13 @@
     figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; }
     .moodboard { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .moodboard img { aspect-ratio: 16 / 9; object-fit: cover; }
+    .photo-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+    .photo-gallery figure { background: rgba(255,255,255,.74); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+    .photo-gallery img { aspect-ratio: 3 / 4; object-fit: cover; }
+    .feature-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+    .feature-pair figure { min-height: 100%; background: rgba(255,255,255,.74); border: 1px solid var(--line); border-radius: 8px; padding: 12px; }
+    .feature-pair img { aspect-ratio: 4 / 5; object-fit: cover; }
+    .section-lead { max-width: 760px; color: var(--muted); margin-bottom: 16px; }
     .accent { border-left: 5px solid var(--tomato); }
     .sun { border-left: 5px solid var(--sun); }
     table { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -108,7 +115,7 @@
     <div class="hero-inner">
       <div class="kicker">Summer Portrait Shooting Plan</div>
       <h1>夏日氛围感人像摄影拍摄方案</h1>
-      <p class="subtitle">基于视频静帧拆解：树林草地、强日光、草帽、白绿穿搭、番茄红点缀与泡泡前景。拍摄器材设定为 Nikon Z8 + Tamron 35-150mm F/2-2.8 Di III VXD for Nikon Z mount。</p>
+      <p class="subtitle">基于视频静帧与两组写真成片拆解：树林草地、强日光、草帽、浅色穿搭、番茄红点缀、葡萄与叶片前景。拍摄器材设定为 Nikon Z8 + Tamron 35-150mm F/2-2.8 Di III VXD for Nikon Z mount。</p>
     </div>
   </header>
 
@@ -133,7 +140,31 @@
     </section>
 
     <section>
-      <h2>参考静帧</h2>
+      <h2>写真成片参考</h2>
+      <p class="section-lead">新增两组写真作为正式视觉参考：一组偏夏日甜妹的清透果蔬感，一组偏薄荷少女的森系光影。网页主视觉和拍摄执行建议以这两组照片为主，视频静帧作为动作和分镜灵感补充。</p>
+      <div class="grid feature-pair">
+        <figure><img src="assets/summer-sweet/summer-sweet-5.jpg" alt="夏日甜妹草帽番茄写真"><figcaption>夏日甜妹：草帽、番茄、白绿穿搭，适合做封面级半身与中近景。</figcaption></figure>
+        <figure><img src="assets/mint-forest/mint-forest-6.jpg" alt="薄荷少女葡萄森系写真"><figcaption>薄荷少女：绿叶前景、葡萄道具和斑驳光影，适合补充森系层次。</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>两组写真图库</h2>
+      <div class="grid photo-gallery">
+        <figure><img src="assets/summer-sweet/summer-sweet-1.jpg" alt="夏日甜妹写真 1"><figcaption>甜妹组 1：用浅色衣服承接阳光，脸部保持高亮清透。</figcaption></figure>
+        <figure><img src="assets/summer-sweet/summer-sweet-2.jpg" alt="夏日甜妹写真 2"><figcaption>甜妹组 2：草帽形成自然阴影，番茄提供红色视觉锚点。</figcaption></figure>
+        <figure><img src="assets/summer-sweet/summer-sweet-5.jpg" alt="夏日甜妹写真 5"><figcaption>甜妹组 3：适合作为主封面，人物、道具和背景关系最完整。</figcaption></figure>
+        <figure><img src="assets/summer-sweet/summer-sweet-7.jpg" alt="夏日甜妹写真 7"><figcaption>甜妹组 4：抓拍动作要轻，保留笑容和手部自然状态。</figcaption></figure>
+        <figure><img src="assets/mint-forest/mint-forest-1.jpg" alt="薄荷少女写真 1"><figcaption>薄荷组 1：叶片前景可以遮挡边缘杂乱，形成更柔的画面。</figcaption></figure>
+        <figure><img src="assets/mint-forest/mint-forest-6.jpg" alt="薄荷少女写真 6"><figcaption>薄荷组 2：葡萄靠近脸部，适合做中近景和局部特写。</figcaption></figure>
+        <figure><img src="assets/mint-forest/mint-forest-8.jpg" alt="薄荷少女写真 8"><figcaption>薄荷组 3：利用树荫里的斑驳亮部，强化森系夏日感。</figcaption></figure>
+        <figure><img src="assets/mint-forest/mint-forest-10.jpg" alt="薄荷少女写真 10"><figcaption>薄荷组 4：长焦压缩背景，让绿色层次变得干净。</figcaption></figure>
+        <figure><img src="assets/mint-forest/mint-forest-11.jpg" alt="薄荷少女写真 11"><figcaption>薄荷组 5：收尾特写，保留眼神光和皮肤通透感。</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>视频静帧灵感拆解</h2>
       <div class="grid moodboard">
         <figure><img src="frames/frame_01_01.00s.jpg" alt="草帽女孩手持番茄的半身画面"><figcaption>半身正面：草帽、番茄、笑容建立人物状态。</figcaption></figure>
         <figure><img src="frames/frame_02_03.20s.jpg" alt="女孩举起两个番茄靠近脸部"><figcaption>近中景：番茄靠近脸部，红色点题。</figcaption></figure>
@@ -144,7 +175,7 @@
         <figure><img src="frames/frame_07_14.20s.jpg" alt="视频抽取静帧 7"><figcaption>情绪延续：让道具和表情产生连续感。</figcaption></figure>
         <figure><img src="frames/frame_08_16.40s.jpg" alt="视频抽取静帧 8"><figcaption>收尾画面：可做一张更干净的近景肖像。</figcaption></figure>
       </div>
-      <p class="note">参考帧来自原视频抽取，画面中的 DJI 字样为源视频自带水印。</p>
+      <p class="note">参考帧来自原视频抽取，用于拆解动作、景别和道具关系；正式网页主视觉已替换为新增写真照片。</p>
     </section>
 
     <section>
@@ -177,7 +208,7 @@
       <h2>分镜拍摄清单</h2>
       <div class="grid">
         <article class="shot">
-          <figure><img src="frames/frame_01_01.00s.jpg" alt="半身正面参考"><figcaption>镜头一：建立人物和夏日道具。</figcaption></figure>
+          <figure><img src="assets/summer-sweet/summer-sweet-5.jpg" alt="夏日甜妹半身参考"><figcaption>镜头一：建立人物和夏日道具。</figcaption></figure>
           <div>
             <h3>1. 正面半身开场</h3>
             <p>人物站在树荫边缘，背景留出深绿树丛。双手托番茄，笑或轻轻说话，抓自然表情。</p>
@@ -190,7 +221,7 @@
         </article>
 
         <article class="shot">
-          <figure><img src="frames/frame_02_03.20s.jpg" alt="番茄靠脸参考"><figcaption>镜头二：红色道具靠近脸部，强化记忆点。</figcaption></figure>
+          <figure><img src="assets/summer-sweet/summer-sweet-2.jpg" alt="番茄靠脸参考"><figcaption>镜头二：红色道具靠近脸部，强化记忆点。</figcaption></figure>
           <div>
             <h3>2. 番茄贴脸中近景</h3>
             <p>让模特把两个番茄放到脸颊两侧，表情从认真到笑。草帽产生脸部上方阴影，反光板从下前方轻补。</p>
@@ -203,7 +234,7 @@
         </article>
 
         <article class="shot">
-          <figure><img src="frames/frame_03_05.40s.jpg" alt="草地低机位参考"><figcaption>镜头三：低机位把草地变成夏日现场。</figcaption></figure>
+          <figure><img src="assets/mint-forest/mint-forest-1.jpg" alt="叶片前景低机位参考"><figcaption>镜头三：用前景把环境变成夏日现场。</figcaption></figure>
           <div>
             <h3>3. 草地低机位坐姿</h3>
             <p>相机贴近草地，前景放野餐篮、番茄或草叶。人物坐在画面中后方，身体略侧，伸手靠近镜头制造互动。</p>
@@ -229,7 +260,7 @@
         </article>
 
         <article class="shot">
-          <figure><img src="frames/frame_08_16.40s.jpg" alt="收尾特写参考"><figcaption>镜头五：压缩背景，做干净肖像。</figcaption></figure>
+          <figure><img src="assets/mint-forest/mint-forest-11.jpg" alt="收尾特写参考"><figcaption>镜头五：压缩背景，做干净肖像。</figcaption></figure>
           <div>
             <h3>5. 150mm 清透特写</h3>
             <p>让人物站到离背景 5 米以上的位置，用长焦压缩树影。草帽边缘保留一点亮边，脸部用白反光板补柔光。</p>
@@ -305,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <p class="small">文件生成位置：/Users/inact/Desktop/OH-WorkSpace/summer_portrait_plan/夏日氛围感人像摄影拍摄方案.html</p>
+      <p class="small">线上页面会随 GitHub Pages 自动更新；本地站点目录：/Users/inact/Desktop/OH-WorkSpace/photography-plans</p>
     </section>
   </main>
 </body>
